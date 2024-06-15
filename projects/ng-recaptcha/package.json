@@ -1,7 +1,7 @@
 {
   "name": "ng-recaptcha",
   "description": "Angular component for Google reCAPTCHA",
-  "version": "13.2.1",
+  "version": "14.0.0",
   "author": "Ruslan Arkhipau <dethariel@gmail.com>",
   "license": "MIT",
   "repository": {
@@ -16,7 +16,7 @@
     "ng-recaptcha"
   ],
   "peerDependencies": {
-    "@angular/core": "^17.0.0"
+    "@angular/core": "^18.0.1"
   },
   "dependencies": {
     "@types/grecaptcha": "^3.0.7",
