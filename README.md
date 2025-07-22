@@ -9,6 +9,8 @@
 
 A simple, configurable, easy-to-start component for handling reCAPTCHA v2 and v3.
 
+> **Find alternative [here](https://www.npmjs.com/package/@semantic-components/re-captcha) for Angular latest version**
+
 ## Table of contents
 
 1. [Installation](#installation)
